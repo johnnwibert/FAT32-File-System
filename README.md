@@ -5,7 +5,7 @@
 ## Group Members
 - **John Doe**: jd19@fsu.edu
 - **Jane Smith**: js19@fsu.edu
-- **Alex Brown**: ab19@fsu.edu
+- **Armani Ruiz**: arj22c@fsu.edu
 ## Division of Labor
 
 ### Part 1: Mounting the Image
@@ -25,16 +25,12 @@
 - **Assigned to**: Alex Brown, Jane Smith
 
 ### Part 5: Update
-- **Responsibilities**: [Description]
-- **Assigned to**: Alex Brown, Jane Smith
+- **Responsibilities**: Implemented write and mv commands, allowing users to modify file contents, dynamically extend cluster chains, and rename or move files and directories while preserving their data and metadata.
+- **Assigned to**: Armani Ruiz
 
 ### Part 6: Delete
-- **Responsibilities**: [Description]
-- **Assigned to**: Jane Smith
-
-### Extra Credit
-- **Responsibilities**: [Description]
-- **Assigned to**: Alex Brown
+- **Responsibilities**: Implemented the rm and rmdir commands, allowing users to remove files and empty directories by marking directory entries as deleted and reclaiming their allocated FAT32 clusters. Included validation to prevent deletion of open files, nonempty directories, and special directory entries.
+- **Assigned to**: Armani Ruiz
 
 ## File Listing
 ```
