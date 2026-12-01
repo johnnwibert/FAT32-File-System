@@ -1,20 +1,29 @@
 # FAT32 File System Utility
 
-[Description]
+The aim of this project is to provide you with a comprehensive understanding of basic file-system design and implementation by working with the FAT32 file system. Throughout this project, you will delve into the intricacies of the FAT32 file system, including its cluster-based storage, FAT tables, sectors, and directory structure.
 
+Your primary task will be to design and implement a user-space, shell-like utility capable of interpreting FAT32 file system images. This utility should allow users to manipulate the given file system image using basic commands without compromising its integrity. It is crucial to ensure that the file system image remains uncorrupted throughout the execution of the program.
+
+To achieve this, your program must adhere to several objectives. Firstly, it should possess a comprehensive understanding of the fundamental commands required to manipulate the file system image. Secondly, it must exhibit robustness by handling various errors that may occur during its execution. Whenever an error arises, the program should provide descriptive error messages to assist users in troubleshooting. Furthermore, the program should continue running smoothly, leaving the file system's state unchanged, even in the presence of erroneous commands or data.
+
+To promote good modular coding design, it is essential to implement each file system command using separate functions. This approach will enhance the program's modularity, readability, and maintainability. For example, the "write" command might require multiple shared lookup functions, an update directory entry function, and an update cluster function. By organizing the code into distinct functions, you will achieve a more structured and efficient implementation.
+
+Throughout the project, you can validate the integrity of the image file by utilizing tools such as Hexedit and mounting it with the loop back option. These techniques will help ensure the accuracy and reliability of your program.
+
+By undertaking this project, you will gain practical experience in working with file systems and develop a solid foundation in understanding the intricacies of the FAT32 file system.
 ## Group Members
-- **John Doe**: jd19@fsu.edu
+- **John Wibert**: jnw22c@fsu.edu
 - **Jane Smith**: js19@fsu.edu
 - **Armani Ruiz**: arj22c@fsu.edu
 ## Division of Labor
 
 ### Part 1: Mounting the Image
-- **Responsibilities**: [Description]
-- **Assigned to**: John Doe
+- **Responsibilities**: User can mount the image file. Error handling included. (Info and Exit commands)
+- **Assigned to**: John Wibert
 
 ### Part 2: Navigation
-- **Responsibilities**: [Description]
-- **Assigned to**: Jane Smith
+- **Responsibilities**: User can navigate the image file. (cd and ls commands)
+- **Assigned to**: John Wibert
 
 ### Part 3: Create
 - **Responsibilities**: [Description]
@@ -37,12 +46,23 @@
 filesys/
 │
 ├── src/
+│ ├── create.c
+│ ├── delete.c
+│ ├── fat32.c
+│ ├── fsutil.c
 │ ├── lexer.c
-│ └── ...
+│ ├── main.c
+│ ├── openfile.c
+│ └── update.c
 │
 ├── include/
-│ └── lexer.h
-│ └── ...
+│ ├── create.h
+│ ├── delete.h
+│ ├── fat32.h
+│ ├── fsutil.h
+│ ├── lexer.h
+│ ├── openfile.h
+│ └── update.h
 │
 ├── README.md
 └── Makefile
@@ -50,30 +70,5 @@ filesys/
 ## How to Compile & Execute
 
 ### Requirements
-- **Compiler**: e.g., `gcc` for C/C++, `rustc` for Rust.
-- **Dependencies**: List any libraries or frameworks necessary (rust only).
-
-### Compilation
-For a C/C++ example:
-```bash
-make
-```
-This will build the executable in ...
-### Execution
-```bash
-make run
-```
-This will run the program ...
-
-## Bugs
-- **Bug 1**: This is bug 1.
-- **Bug 2**: This is bug 2.
-- **Bug 3**: This is bug 3.
-
-## Extra Credit
-- **Extra Credit 1**: [Extra Credit Option]
-- **Extra Credit 2**: [Extra Credit Option]
-- **Extra Credit 3**: [Extra Credit Option]
-
-## Considerations
-[Description]
+Need fat32.img file.
+Run "make" from the root, then ./filesys (path_to_fat32.img)
