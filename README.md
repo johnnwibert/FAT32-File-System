@@ -13,7 +13,7 @@ Throughout the project, you can validate the integrity of the image file by util
 By undertaking this project, you will gain practical experience in working with file systems and develop a solid foundation in understanding the intricacies of the FAT32 file system.
 ## Group Members
 - **John Wibert**: jnw22c@fsu.edu
-- **Jane Smith**: js19@fsu.edu
+- **Robert Began**: rgb23a@fsu.edu
 - **Armani Ruiz**: arj22c@fsu.edu
 ## Division of Labor
 
@@ -26,12 +26,12 @@ By undertaking this project, you will gain practical experience in working with 
 - **Assigned to**: John Wibert
 
 ### Part 3: Create
-- **Responsibilities**: [Description]
-- **Assigned to**: Alex Brown
+- **Responsibilities**: Implemented the mkdir and creat commands to create new directories and empty files, including cluster allocation and the "." and ".." entries. Wrote the shared helpers in fsutil.c. Included checks for duplicate and invalid names.
+- **Assigned to**: Robert Began
 
 ### Part 4: Read
-- **Responsibilities**: [Description]
-- **Assigned to**: Alex Brown, Jane Smith
+- **Responsibilities**: Implemented the open, close, lsof, lseek, and read commands using an open file table that tracks each file's mode, offset, and path. Included checks for invalid modes, unopened files, directories, and offsets past the end of the file
+- **Assigned to**: Robert Began
 
 ### Part 5: Update
 - **Responsibilities**: Implemented write and mv commands, allowing users to modify file contents, dynamically extend cluster chains, and rename or move files and directories while preserving their data and metadata.
